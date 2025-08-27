@@ -1,0 +1,144 @@
+[
+  {
+    "product_id": "2442SL",
+    "charges": [
+      {
+        "chargeName": "PT Run Charge Embroidery per 1K",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "PT Run Charge Imprint single",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "PT Set-up Imprinted Multi color",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "PT Set-up Imprinted Single",
+        "chargeType": "Setup"
+      }
+    ]
+  },
+  {
+    "product_id": "AKT5060SL",
+    "charges": [
+      {
+        "chargeName": "PT Run Charge Embroidery per 1K",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "PT Set-up Embroidered",
+        "chargeType": "Setup"
+      }
+    ]
+  },
+  {
+    "product_id": "BBQ25",
+    "charges": [
+      {
+        "chargeName": "Additional Color/Location",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Setup Charge",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Setup Charge: Laser",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor Large Imprint \u2013 Textile",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      },
+      {
+        "chargeName": "Utensil Laser Engraving",
+        "chargeType": "Run"
+      }
+    ]
+  },
+  {
+    "product_id": "BBQ28",
+    "charges": [
+      {
+        "chargeName": "Additional Color/Location",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Setup Charge",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Setup Charge: Laser",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor Large Imprint \u2013 Textile",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      },
+      {
+        "chargeName": "Utensil Laser Engraving",
+        "chargeType": "Run"
+      }
+    ]
+  },
+  {
+    "product_id": "BBQ4",
+    "charges": [
+      {
+        "chargeName": "Setup Charge",
+        "chargeType": "Setup"
+      }
+    ]
+  },
+  {
+    "product_id": "BBQ42",
+    "charges": [
+      {
+        "chargeName": "Additional Color/Location",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Setup Charge",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Setup Charge: Laser",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor Large Imprint",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      },
+      {
+        "chargeName": "Utensil Laser Engraving",
+        "chargeType": "Run"
+      }
+    ]
+  }
+]

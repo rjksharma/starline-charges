@@ -1,0 +1,1498 @@
+[
+  {
+    "product_id": "STN20",
+    "charges": [
+      {
+        "chargeName": "1st Line Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "2 Color Running Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "3-4 Color Drinkware Chg",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Additional Color/Location",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Additional Line(s) Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Laser Mug Running Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Setup Charge",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Setup Charge: Laser",
+        "chargeType": "Setup"
+      }
+    ]
+  },
+  {
+    "product_id": "EL236",
+    "charges": [
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor Large Imprint",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      }
+    ]
+  },
+  {
+    "product_id": "CP50C",
+    "charges": [
+      {
+        "chargeName": "Digital Laminate Panel Additional Location",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Setup Charge",
+        "chargeType": "Setup"
+      }
+    ]
+  },
+  {
+    "product_id": "CP30W",
+    "charges": [
+      {
+        "chargeName": "Digital Laminate Panel Additional Location",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Setup Charge",
+        "chargeType": "Setup"
+      }
+    ]
+  },
+  {
+    "product_id": "UPK78",
+    "charges": [
+      {
+        "chargeName": "Golf Magnet Clip",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Laser Mug Running Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "PT Run Charge Imprint",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "PT Set-up Kit",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor Large Imprint",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Upgraded Carabiner Clip",
+        "chargeType": "Setup"
+      }
+    ]
+  },
+  {
+    "product_id": "WLBRSL",
+    "charges": [
+      {
+        "chargeName": "PT Set-up Embroidered",
+        "chargeType": "Setup"
+      }
+    ]
+  },
+  {
+    "product_id": "UPK50",
+    "charges": [
+      {
+        "chargeName": "1st Line Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "2 Color Running Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "3-4 Color Drinkware Chg",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Additional Color/Location",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Additional Line(s) Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Laser Mug Running Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Setup Charge",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Setup Charge: Laser",
+        "chargeType": "Setup"
+      }
+    ]
+  },
+  {
+    "product_id": "HW58",
+    "charges": [
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor Large Imprint",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      }
+    ]
+  },
+  {
+    "product_id": "WN45",
+    "charges": [
+      {
+        "chargeName": "Laser Additional Location Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Setup Charge: Laser",
+        "chargeType": "Setup"
+      }
+    ]
+  },
+  {
+    "product_id": "EL195",
+    "charges": [
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor Large Imprint",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      }
+    ]
+  },
+  {
+    "product_id": "EBY06",
+    "charges": [
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor Large Imprint",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      }
+    ]
+  },
+  {
+    "product_id": "EL216",
+    "charges": [
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor Large Imprint",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      }
+    ]
+  },
+  {
+    "product_id": "EL213",
+    "charges": [
+      {
+        "chargeName": "Laser Additional Location Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Setup Charge: Laser",
+        "chargeType": "Setup"
+      }
+    ]
+  },
+  {
+    "product_id": "EL225",
+    "charges": [
+      {
+        "chargeName": "Laser Additional Location Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Setup Charge: Laser",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor Large Imprint",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      }
+    ]
+  },
+  {
+    "product_id": "BG371",
+    "charges": [
+      {
+        "chargeName": "Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      }
+    ]
+  },
+  {
+    "product_id": "TRV02",
+    "charges": [
+      {
+        "chargeName": "1st Line Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Additional Line(s) Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor Large Imprint",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      }
+    ]
+  },
+  {
+    "product_id": "UPK59",
+    "charges": [
+      {
+        "chargeName": "FREE Setup Uniball TC",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Gift Box Decoration",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Pad Print Uniball Run Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Setup Pad Uniball",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor Large Imprint",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      },
+      {
+        "chargeName": "TruColor Uniball Run Charge",
+        "chargeType": "Run"
+      }
+    ]
+  },
+  {
+    "product_id": "UPK24",
+    "charges": [
+      {
+        "chargeName": "FREE Setup Uniball TC",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Gift Box Decoration",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Laser Mug Running Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Pad Print Uniball Run Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Setup Charge: Laser",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Setup Pad Uniball",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor Large Imprint",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      },
+      {
+        "chargeName": "TruColor Uniball Run Charge",
+        "chargeType": "Run"
+      }
+    ]
+  },
+  {
+    "product_id": "EL164",
+    "charges": [
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor Additional Location Run Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor Large Imprint",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      }
+    ]
+  },
+  {
+    "product_id": "EL229",
+    "charges": [
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor Large Imprint",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      }
+    ]
+  },
+  {
+    "product_id": "STN38",
+    "charges": [
+      {
+        "chargeName": "Laser Additional Location Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Setup Charge: Laser",
+        "chargeType": "Setup"
+      }
+    ]
+  },
+  {
+    "product_id": "LCI55",
+    "charges": [
+      {
+        "chargeName": "Laser Additional Location Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Setup Charge: Laser",
+        "chargeType": "Setup"
+      }
+    ]
+  },
+  {
+    "product_id": "PB22",
+    "charges": []
+  },
+  {
+    "product_id": "WD05",
+    "charges": [
+      {
+        "chargeName": "Setup Charge",
+        "chargeType": "Setup"
+      }
+    ]
+  },
+  {
+    "product_id": "UPK41",
+    "charges": [
+      {
+        "chargeName": "Gift Box Decoration",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Laser Mug Running Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Setup Charge: Laser",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor Large Imprint",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      }
+    ]
+  },
+  {
+    "product_id": "SL216SS",
+    "charges": []
+  },
+  {
+    "product_id": "EL79",
+    "charges": [
+      {
+        "chargeName": "Setup Charge",
+        "chargeType": "Setup"
+      }
+    ]
+  },
+  {
+    "product_id": "SL233SS",
+    "charges": [
+      {
+        "chargeName": "1st Line Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "2 Color Running Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "3-4 Color Drinkware Chg",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Additional Color/Location",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Additional Line(s) Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Laser Mug Running Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Setup Charge",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Setup Charge: Laser",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor Large Imprint",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      },
+      {
+        "chargeName": "TruColor Running Charge (up to 3 sq in)",
+        "chargeType": "Run"
+      }
+    ]
+  },
+  {
+    "product_id": "FL215",
+    "charges": [
+      {
+        "chargeName": "Laser Additional Location Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Setup Charge: Laser",
+        "chargeType": "Setup"
+      }
+    ]
+  },
+  {
+    "product_id": "BG385",
+    "charges": [
+      {
+        "chargeName": "1st Line Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Additional Line(s) Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor Large Imprint",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      }
+    ]
+  },
+  {
+    "product_id": "CB170",
+    "charges": [
+      {
+        "chargeName": "Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      }
+    ]
+  },
+  {
+    "product_id": "UPK49",
+    "charges": [
+      {
+        "chargeName": "Gift Box Decoration",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor Large Imprint",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      }
+    ]
+  },
+  {
+    "product_id": "EL165",
+    "charges": [
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor Large Imprint",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      }
+    ]
+  },
+  {
+    "product_id": "UPK47",
+    "charges": [
+      {
+        "chargeName": "Gift Box Decoration",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Laser Mug Running Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Setup Charge: Laser",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor Large Imprint",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      }
+    ]
+  },
+  {
+    "product_id": "BYC23",
+    "charges": [
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor Large Imprint",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      }
+    ]
+  },
+  {
+    "product_id": "TRU18SL",
+    "charges": [
+      {
+        "chargeName": "Golf Magnet Clip",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "PT Run Charge Embroidery Over 8k",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "PT Run Charge Imprint",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "PT Set-up Embroidered",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "PT Set-up Imprint Multi color",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "PT Set-up Imprinted",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Upgraded Carabiner Clip",
+        "chargeType": "Setup"
+      }
+    ]
+  },
+  {
+    "product_id": "FB701",
+    "charges": [
+      {
+        "chargeName": "1st Line Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Additional Color/Location",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Additional Line(s) Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Laser Mug Running Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Set-up Tru.0",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Setup Charge",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Setup Charge: Laser",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TRU.0 Half Wrap Run Charge",
+        "chargeType": "Run"
+      }
+    ]
+  },
+  {
+    "product_id": "FB58",
+    "charges": [
+      {
+        "chargeName": "1st Line Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "2 Color Running Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "3-4 Color Drinkware Chg",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Additional Color/Location",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Additional Line(s) Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Laser Mug Running Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Set-up Tru.0",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Setup Charge",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Setup Charge: Laser",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TRU.0 Full Wrap Run Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TRU.0 Half Wrap Run Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor Large Imprint",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      },
+      {
+        "chargeName": "TruColor Running Charge (up to 3 sq in)",
+        "chargeType": "Run"
+      }
+    ]
+  },
+  {
+    "product_id": "FSSB5060SL",
+    "charges": []
+  },
+  {
+    "product_id": "FL189",
+    "charges": [
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Setup Charge",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor Additional Location Run Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor Large Imprint",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      }
+    ]
+  },
+  {
+    "product_id": "BG372",
+    "charges": [
+      {
+        "chargeName": "Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      }
+    ]
+  },
+  {
+    "product_id": "BG378",
+    "charges": [
+      {
+        "chargeName": "Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      }
+    ]
+  },
+  {
+    "product_id": "JS008",
+    "charges": [
+      {
+        "chargeName": "EMBROIDERY EDIT CHARGE",
+        "chargeType": "Order"
+      },
+      {
+        "chargeName": "EMBROIDERY Provided Tape",
+        "chargeType": "Order"
+      },
+      {
+        "chargeName": "EMBROIDERY Set-up over 8,001 stitches",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Embroidery Running Charge over 8,001",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Embroidery Running Charge up to 8,000",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Embroidery Setup Charge Up to 8,000 Stitches",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Non Stock Color Charge",
+        "chargeType": "Order"
+      },
+      {
+        "chargeName": "Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Setup Charge: Laser",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Swatch Charge",
+        "chargeType": "Order"
+      },
+      {
+        "chargeName": "TruColor Large Imprint \u2013 Textile",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      }
+    ]
+  },
+  {
+    "product_id": "JJ013",
+    "charges": [
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor Large Imprint",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      }
+    ]
+  },
+  {
+    "product_id": "BG349",
+    "charges": [
+      {
+        "chargeName": "1st Line Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Additional Line(s) Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor Large Imprint",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      }
+    ]
+  },
+  {
+    "product_id": "BP03",
+    "charges": [
+      {
+        "chargeName": "Setup Charge",
+        "chargeType": "Setup"
+      }
+    ]
+  },
+  {
+    "product_id": "GFSR",
+    "charges": [
+      {
+        "chargeName": "FREE Setup Uniball TC",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Pad Print Uniball Run Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Setup Pad Uniball",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      },
+      {
+        "chargeName": "TruColor Uniball Run Charge",
+        "chargeType": "Run"
+      }
+    ]
+  },
+  {
+    "product_id": "JSE",
+    "charges": [
+      {
+        "chargeName": "FREE Setup Uniball TC",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Pad Print Uniball Run Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Setup Pad Uniball",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      },
+      {
+        "chargeName": "TruColor Uniball Run Charge",
+        "chargeType": "Run"
+      }
+    ]
+  },
+  {
+    "product_id": "SL188GP",
+    "charges": [
+      {
+        "chargeName": "1st Line Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "2 Color Running Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "3-4 Color Drinkware Chg",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Additional Color/Location",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Additional Line(s) Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Laser Mug Running Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Setup Charge",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Setup Charge: Laser",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor Large Imprint",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      },
+      {
+        "chargeName": "TruColor Running Charge (up to 3 sq in)",
+        "chargeType": "Run"
+      }
+    ]
+  },
+  {
+    "product_id": "EL224",
+    "charges": [
+      {
+        "chargeName": "Laser Additional Location Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Setup Charge: Laser",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor Large Imprint",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      }
+    ]
+  },
+  {
+    "product_id": "WLB5060SL",
+    "charges": []
+  },
+  {
+    "product_id": "SUB11SL",
+    "charges": []
+  },
+  {
+    "product_id": "UPK44",
+    "charges": [
+      {
+        "chargeName": "Gift Box Decoration",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor Large Imprint",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      }
+    ]
+  },
+  {
+    "product_id": "UPK73",
+    "charges": [
+      {
+        "chargeName": "Gift Box Decoration",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Laser Mug Running Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Setup Charge: Laser",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor Large Imprint",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      }
+    ]
+  },
+  {
+    "product_id": "STN19",
+    "charges": [
+      {
+        "chargeName": "1st Line Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Additional Line(s) Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Laser Mug Running Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Setup Charge: Laser",
+        "chargeType": "Setup"
+      }
+    ]
+  },
+  {
+    "product_id": "STN36",
+    "charges": [
+      {
+        "chargeName": "2 Color Running Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "3-4 Color Drinkware Chg",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Additional Color/Location",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Laser Mug Running Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Setup Charge",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Setup Charge: Laser",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      },
+      {
+        "chargeName": "TruColor Run Charge Handled",
+        "chargeType": "Run"
+      }
+    ]
+  },
+  {
+    "product_id": "FB301SS",
+    "charges": [
+      {
+        "chargeName": "Laser Additional Location Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Setup Charge: Laser",
+        "chargeType": "Setup"
+      }
+    ]
+  },
+  {
+    "product_id": "FB29",
+    "charges": [
+      {
+        "chargeName": "1st Line Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "2 Color Running Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "3-4 Color Drinkware Chg",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Additional Color/Location",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Additional Line(s) Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Laser Mug Running Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Set-up Tru.0",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Setup Charge",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Setup Charge: Laser",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TRU.0 Full Wrap Run Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TRU.0 Half Wrap Run Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor Large Imprint",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      },
+      {
+        "chargeName": "TruColor Running Charge (up to 3 sq in)",
+        "chargeType": "Run"
+      }
+    ]
+  },
+  {
+    "product_id": "UPK77",
+    "charges": [
+      {
+        "chargeName": "Golf Magnet Clip",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "PT Run Charge Imprint",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "PT Set-up Kit",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor Large Imprint",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Upgraded Carabiner Clip",
+        "chargeType": "Setup"
+      }
+    ]
+  },
+  {
+    "product_id": "SL265PR",
+    "charges": [
+      {
+        "chargeName": "1st Line Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "2 Color Running Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "3-4 Color Drinkware Chg",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Additional Color/Location",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Additional Line(s) Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Laser Mug Running Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Set-up Tru.0",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Setup Charge",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Setup Charge: Laser",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TRU.0 Full Wrap Run Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TRU.0 Half Wrap Run Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor Large Imprint",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      },
+      {
+        "chargeName": "TruColor Running Charge (up to 3 sq in)",
+        "chargeType": "Run"
+      }
+    ]
+  },
+  {
+    "product_id": "UPK19PR",
+    "charges": [
+      {
+        "chargeName": "Gift Box Decoration",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Laser Mug Running Charge",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Personalization",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "Set-up TruColor",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "Setup Charge: Laser",
+        "chargeType": "Setup"
+      },
+      {
+        "chargeName": "TruColor Large Imprint",
+        "chargeType": "Run"
+      },
+      {
+        "chargeName": "TruColor PMS Color Match",
+        "chargeType": "Order"
+      }
+    ]
+  }
+]
